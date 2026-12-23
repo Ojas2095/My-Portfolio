@@ -20,7 +20,7 @@
       ['MorphOS', 'a generative operating system built with Next.js, Three.js, and Gemini Vision'],
       ['VoiceShield', 'a real-time voice-cloning attack detection system using spectrogram classifiers and WebSockets'],
       ['NaviiGo', 'a connected travel companion with itinerary discovery, booking workflows, and geospatial mapping'],
-      ['ColdEmailAI', 'an AI workflow that researches context, drafts personalized outreach, and tracks responses']
+      ['Lead Enrichment Agent', 'an agent that reads company websites and returns profiles checked against the site itself']
     ]
   };
 
@@ -28,7 +28,7 @@
     { keys: ['who is', 'about', 'ojaswee', 'introduce'], answer: () => `${data.name} is a B.Tech Computer Science student at UPES, co-founder and CTO of NaviiGo, and a builder of AI products, high-performance interfaces, and full-stack systems. He is currently open to internships and hard problems.` },
     { keys: ['skill', 'stack', 'technology', 'tech'], answer: () => `His current toolkit is ${data.stack}. React and JavaScript are the daily drivers; AI tooling, APIs, and thoughtful UI are the through-line.` },
     { keys: ['project', 'built', 'work'], answer: () => `A few highlights:\n\n${data.projects.map(([name, description]) => `• **${name}** — ${description}.`).join('\n')}\n\nUse the Selected work section for repository links.` },
-    { keys: ['experience', 'intern', 'work history', 'career'], answer: () => `Ojaswee is co-founder and CTO of NaviiGo, a React Developer Intern at Sentienta QualityAI (return offer), a Full Stack Developer Intern at BuildXLayer, and an open-source contributor across tscircuit, OWASP Nest, and the ZIO ecosystem.` },
+    { keys: ['experience', 'intern', 'work history', 'career'], answer: () => `Ojaswee is co-founder and CTO of NaviiGo, was a React Developer Intern at Sentienta QualityAI in summer 2025 and 2026, and a Full Stack Developer Intern at BuildXLayer. He also has fixes merged in kcolbchain and stoa.` },
     { keys: ['hire', 'special', 'strength', 'why'], answer: () => `He combines product curiosity with delivery: 8 data-intensive QA interfaces shipped, sub-second target page loads at NaviiGo, 40% lower query latency, open-source contributions, and a habit of shipping under pressure.` },
     { keys: ['contact', 'email', 'reach', 'connect'], answer: () => `The easiest way to reach Ojaswee is [${data.email}](mailto:${data.email}). You can also find him on [LinkedIn](${data.linkedin}) or [GitHub](${data.github}).` },
     { keys: ['resume', 'cv', 'download'], answer: () => { setTimeout(() => document.querySelector(`a[download="${resumeFile}"]`)?.click(), 250); return 'Starting the résumé download now. If the browser asks, save the PDF as ResumeOjaswee_5thSem.pdf.'; } },
