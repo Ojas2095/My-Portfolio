@@ -1,6 +1,12 @@
 # Ojaswee Upadhyay — Portfolio
 
-A static, signal-first developer portfolio for Ojaswee Upadhyay. The site uses semantic HTML, vanilla CSS, and dependency-light JavaScript so it can be deployed on Vercel or served from a small container.
+My portfolio, built around a 3×3 cube that starts scrambled and is solved in 20 moves as you scroll. You can also take the cube and solve it against a clock.
+
+Plain HTML, CSS and JavaScript with no framework and no build step. The cube is drawn on a 2D canvas.
+
+- `cube.js`: cube state, moves in standard notation, and drawing
+- `site.js`: projects, scroll solving, and the playable cube
+- `contact.js`: contact form
 
 ## Requirements
 
@@ -31,7 +37,7 @@ Then open the URL printed by the server. Opening `index.html` directly also work
 npm test
 ```
 
-The offline smoke test verifies the HTML entry point, JavaScript syntax, Vercel résumé headers, and the bundled PDF signature.
+The offline smoke test verifies the HTML entry point, JavaScript syntax, Vercel résumé headers, the bundled PDF, and that the cube turns and solves correctly.
 
 ## Deploy
 
@@ -50,4 +56,4 @@ Open <http://localhost:8080>.
 
 ## Résumé download
 
-The primary call-to-action and command menu both point to `ResumeOjaswee_5thSem.pdf`. Vercel is configured to serve that path with an attachment `Content-Disposition` header so it downloads instead of opening inline.
+The résumé links point to `ResumeOjaswee_5thSem.pdf`. Vercel is configured to serve that path with an attachment `Content-Disposition` header so it downloads instead of opening inline.

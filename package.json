@@ -5,7 +5,7 @@
   },
   "name": "my-portfolio",
   "version": "1.0.0",
-  "description": "A static, signal-first portfolio for Ojaswee Upadhyay",
+  "description": "Portfolio of Ojaswee Upadhyay, built around a cube that solves itself as you scroll",
   "main": "app.js",
   "scripts": {
     "test": "node test/site-smoke.js"
